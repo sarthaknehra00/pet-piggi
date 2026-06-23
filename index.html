@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuradha's Piggi Kingdom 🐷👑</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating background container -->
+    <div id="particles-container"></div>
+
+    <!-- Music Toggle Button (synthesized audio activation) -->
+    <button id="music-toggle" class="glass-btn float-btn" aria-label="Toggle Sound Effects">
+        <span class="btn-icon">🔊</span>
+        <span class="btn-text">Sound Effects: On</span>
+    </button>
+
+    <div class="app-container">
+        <!-- HERO SECTION -->
+        <header class="hero-section">
+            <div class="badge-wrapper">
+                <span class="cute-badge">Piggi Level: Maximum Cute 💖</span>
+            </div>
+            <h1 class="main-title">Anuradha's Piggi Kingdom</h1>
+            <p class="subtitle">A special sanctuary dedicated to the prettiest, most dramatic, and most beloved piggi in the universe!</p>
+            <div class="scroll-indicator">
+                <span>Scroll down for good things</span>
+                <span class="arrow">↓</span>
+            </div>
+        </header>
+
+        <!-- INTERACTIVE BOOP SECTION -->
+        <section class="interactive-section glass-card" id="boop-station">
+            <h2 class="section-title">The Boop Station</h2>
+            <p class="section-desc">Scientific research shows that booping Anuradha's nose makes her oink with happiness. Try it yourself!</p>
+
+            <div class="boop-container">
+                <!-- Dialogue bubble for Piggi -->
+                <div class="speech-bubble" id="speech-bubble">
+                    <span id="speech-text">Oink! Click my nose to boop me! 🐽</span>
+                </div>
+
+                <!-- Pig Interactive SVG -->
+                <div class="pig-wrapper" id="pig-wrapper">
+                    <svg class="pig-svg" viewBox="0 0 300 300" width="280" height="280">
+                        <defs>
+                            <!-- Crown Gradient -->
+                            <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFE066" />
+                                <stop offset="50%" stop-color="#F5B041" />
+                                <stop offset="100%" stop-color="#D35400" />
+                            </linearGradient>
+                            <!-- Pig Skin Gradient -->
+                            <linearGradient id="pig-skin" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFF0F5" />
+                                <stop offset="40%" stop-color="#FFC0CB" />
+                                <stop offset="100%" stop-color="#FFA6C9" />
+                            </linearGradient>
+                            <!-- Snout Gradient -->
+                            <linearGradient id="pig-snout" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFB7C5" />
+                                <stop offset="100%" stop-color="#FF69B4" />
+                            </linearGradient>
+                            <!-- Blush Gradient -->
+                            <radialGradient id="blush-grad">
+                                <stop offset="0%" stop-color="#FF527B" stop-opacity="0.6" />
+                                <stop offset="100%" stop-color="#FFB6C1" stop-opacity="0" />
+                            </radialGradient>
+                            <!-- Snout Shadow -->
+                            <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+                                <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#FF1493" flood-opacity="0.15" />
+                            </filter>
+                        </defs>
+
+                        <!-- Ears -->
+                        <!-- Left Ear -->
+                        <path class="pig-ear left-ear" d="M 60 110 C 20 80, 20 30, 80 50 C 90 60, 95 80, 80 100 Z" fill="#FFA6C9" stroke="#FF69B4" stroke-width="3" />
+                        <path class="pig-ear-inner left-ear-inner" d="M 55 95 C 30 75, 35 45, 70 60 Z" fill="#FF8DA1" />
+
+                        <!-- Right Ear -->
+                        <path class="pig-ear right-ear" d="M 240 110 C 280 80, 280 30, 220 50 C 210 60, 205 80, 220 100 Z" fill="#FFA6C9" stroke="#FF69B4" stroke-width="3" />
+                        <path class="pig-ear-inner right-ear-inner" d="M 245 95 C 270 75, 265 45, 230 60 Z" fill="#FF8DA1" />
+
+                        <!-- Head -->
+                        <circle cx="150" cy="150" r="95" fill="url(#pig-skin)" stroke="#FF69B4" stroke-width="4" filter="url(#shadow)" />
+
+                        <!-- Crown (Princess Piggi) -->
+                        <g class="pig-crown">
+                            <path d="M 110 67 L 120 40 L 135 55 L 150 30 L 165 55 L 180 40 L 190 67 Z" fill="url(#gold-grad)" stroke="#E67E22" stroke-width="2" />
+                            <circle cx="120" cy="40" r="4" fill="#E74C3C" />
+                            <circle cx="150" cy="30" r="5" fill="#9B59B6" />
+                            <circle cx="180" cy="40" r="4" fill="#3498DB" />
+                            <!-- Crown Jewels -->
+                            <rect x="145" y="50" width="10" height="10" rx="2" fill="#E74C3C" transform="rotate(45 150 55)" />
+                        </g>
+
+                        <!-- Eyes -->
+                        <!-- Left Eye -->
+                        <g class="pig-eye left-eye">
+                            <ellipse cx="110" cy="130" rx="10" ry="12" fill="#2C3E50" />
+                            <!-- Sparkles -->
+                            <circle cx="107" cy="125" r="4.5" fill="#FFFFFF" />
+                            <circle cx="113" cy="134" r="2" fill="#FFFFFF" />
+                        </g>
+                        <!-- Right Eye -->
+                        <g class="pig-eye right-eye">
+                            <ellipse cx="190" cy="130" rx="10" ry="12" fill="#2C3E50" />
+                            <!-- Sparkles -->
+                            <circle cx="187" cy="125" r="4.5" fill="#FFFFFF" />
+                            <circle cx="193" cy="134" r="2" fill="#FFFFFF" />
+                        </g>
+
+                        <!-- Cheeks Blush -->
+                        <ellipse cx="85" cy="165" rx="15" ry="10" fill="url(#blush-grad)" />
+                        <ellipse cx="215" cy="165" rx="15" ry="10" fill="url(#blush-grad)" />
+
+                        <!-- Snout/Nose (The Interactive Part) -->
+                        <g id="pig-snout-interactive" class="pig-snout-group">
+                            <ellipse cx="150" cy="175" rx="42" ry="30" fill="url(#pig-snout)" stroke="#FF1493" stroke-width="4.5" />
+                            <!-- Nostrils -->
+                            <ellipse cx="134" cy="175" rx="8" ry="11" fill="#880E4F" opacity="0.8" />
+                            <ellipse cx="166" cy="175" rx="8" ry="11" fill="#880E4F" opacity="0.8" />
+                            <!-- Snout shine -->
+                            <path d="M 125 160 Q 150 150 175 160" stroke="#FFFFFF" stroke-width="3" fill="none" opacity="0.6" stroke-linecap="round" />
+                        </g>
+
+                        <!-- Mouth (under snout, slightly visible) -->
+                        <path d="M 138 215 Q 150 225 162 215" stroke="#FF69B4" stroke-width="4.5" fill="none" stroke-linecap="round" />
+                    </svg>
+                </div>
+
+                <!-- Boop Counter -->
+                <div class="counter-display">
+                    <span class="counter-label">Boop-O-Meter:</span>
+                    <span id="boop-count" class="counter-val">0</span>
+                    <span class="counter-unit">Boops</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SPECIFICATIONS / COMPLIMENTS SECTION -->
+        <section class="details-section" id="piggi-specs">
+            <div class="section-header">
+                <h2 class="section-title">Anuradha's Piggi Specifications</h2>
+                <p class="section-desc">A detailed analysis of what makes her the most exceptional piggi in existence.</p>
+            </div>
+
+            <div class="cards-grid">
+                <!-- Card 1: Her Nose -->
+                <div class="spec-card glass-card">
+                    <div class="card-icon">🐽</div>
+                    <h3>Her Cute Nose</h3>
+                    <p>Perfect for booping. Wiggles with excitement when she sees food, laughs, or gets dramatic. Has a 100% success rate in melting hearts.</p>
+                    <span class="stat-tag">Stat: 10/10 Boopable</span>
+                </div>
+
+                <!-- Card 2: Beautiful Eyes -->
+                <div class="spec-card glass-card">
+                    <div class="card-icon">✨👀</div>
+                    <h3>Beautiful Eyes</h3>
+                    <p>Sparkling, full of high-definition drama, and absolutely beautiful. They hold a superpower that makes me say "yes" to everything.</p>
+                    <span class="stat-tag">Stat: Infinite Sparkle</span>
+                </div>
+
+                <!-- Card 3: Drama Quotient -->
+                <div class="spec-card glass-card">
+                    <div class="card-icon">🎭👑</div>
+                    <h3>Drama Quotient</h3>
+                    <p>Operates at a solid 150% capacity. Should be nominated for an Oscar. Especially active when hungry, sleepy, or teasing me.</p>
+                    <span class="stat-tag">Stat: Max Drama</span>
+                </div>
+
+                <!-- Card 4: Piggi Anger Mode -->
+                <div class="spec-card glass-card">
+                    <div class="card-icon">🦖💢</div>
+                    <h3>Anger Mode</h3>
+                    <p>Turns into a tiny angry puffball. Highly dangerous but extremely cute. Instantly deactivated by offering chocolates or favorite snacks.</p>
+                    <span class="stat-tag">Stat: Cute Danger</span>
+                </div>
+
+                <!-- Card 5: Cute Smile -->
+                <div class="spec-card glass-card">
+                    <div class="card-icon">🌸😊</div>
+                    <h3>Contagious Smile</h3>
+                    <p>Capable of lighting up the darkest room and immediately wiping away a bad day. Highly infectious; makes me smile instantly.</p>
+                    <span class="stat-tag">Stat: 1000 Volts Bright</span>
+                </div>
+
+                <!-- Card 6: Sleepy Mode -->
+                <div class="spec-card glass-card">
+                    <div class="card-icon">😴🧸</div>
+                    <h3>Sleepy Piggi</h3>
+                    <p>Requires 10+ hours of beauty sleep. Turns into a cuddle monster and starts mumbling cute things. Do not disturb (unless you have food).</p>
+                    <span class="stat-tag">Stat: 99% Comfy</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ENVELOPE / LOVE LETTER SECTION -->
+        <section class="letter-section" id="piggi-letter">
+            <h2 class="section-title">A Message for My Piggi</h2>
+            <p class="section-desc">A tiny secret message just for her. Click below to read it!</p>
+
+            <div class="envelope-wrapper">
+                <!-- Interactive Envelope -->
+                <div class="envelope" id="envelope">
+                    <div class="envelope-front">
+                        <div class="heart-seal">💖</div>
+                        <p class="envelope-text">For Anuradha 🐷</p>
+                        <button id="open-envelope-btn" class="cute-btn">Open Letter</button>
+                    </div>
+                </div>
+
+                <!-- Unfolded Letter (Initially hidden, revealed with animation) -->
+                <div class="letter-card glass-card hidden" id="letter-card">
+                    <button class="close-letter-btn" id="close-letter-btn">×</button>
+                    <div class="letter-content">
+                        <div class="letter-header">
+                            <span class="letter-stamp">🐷💌</span>
+                            <h3>Dear Anuradha,</h3>
+                        </div>
+                        <div class="letter-body" id="letter-body">
+                            <!-- Typed letter content goes here -->
+                        </div>
+                        <div class="letter-footer">
+                            <p>Forever Yours,</p>
+                            <p class="signature">Sarthak ❤️</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="main-footer">
+            <p>Made with love & teasing for Anuradha by Sarthak. © 2026</p>
+            <p class="footer-oink">Oink oink! 🐷💕</p>
+        </footer>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
